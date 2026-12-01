@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ПДРЕ · Прототип калькулятора</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="model.js"></script>
+  <script defer src="views.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#calculations" aria-label="ПДРЕ, список расчётов">
+        <div class="mark" aria-hidden="true"></div>
+        <div><span class="brand-name">ПДРЕ</span><span class="brand-product">Расчёты маршрутов</span></div>
+      </a>
+      <nav class="nav" aria-label="Разделы">
+        <a class="nav-item" href="#calculations" id="nav-calculations"><span class="nav-icon" aria-hidden="true"></span>Расчёты</a>
+        <a class="nav-item" href="#park" id="nav-park"><span class="nav-icon park" aria-hidden="true"></span>Данные парка</a>
+      </nav>
+      <div class="park-account"><span class="park-initial" aria-hidden="true">П</span>Парк «Пример»</div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <nav class="crumbs" id="breadcrumbs" aria-label="Путь к экрану"></nav>
+        <label class="role-switch">Роль в прототипе
+          <select id="role" class="role">
+            <option value="author">Автор расчёта</option>
+            <option value="reviewer">Проверяющий</option>
+            <option value="reader">Просмотр и выгрузка</option>
+            <option value="data">Ответственный за данные</option>
+          </select>
+        </label>
+      </header>
+      <main id="screen"></main>
+      <noscript>Для интерактивного прототипа нужно включить JavaScript.</noscript>
+    </div>
+  </div>
+</body>
+</html>
